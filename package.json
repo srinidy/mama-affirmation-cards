@@ -1,0 +1,36 @@
+{
+  "name": "mama-affirmation-cards",
+  "private": true,
+  "version": "1.0.0",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18"
+  },
+  "scripts": {
+    "cards": "node scripts/build-cards.ts",
+    "predev": "npm run cards",
+    "dev": "vite",
+    "pretest": "npm run cards",
+    "test": "vitest run",
+    "prebuild": "npm run cards",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@fontsource/cormorant-garamond": "^6.0.0",
+    "@fontsource/jost": "^6.0.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.4.0",
+    "read-excel-file": "^9.3.32",
+    "typescript": "^7.1.2",
+    "vite": "^8.4.6",
+    "vite-plugin-pwa": "^2.0.0",
+    "vitest": "^5.1.2"
+  }
+}
