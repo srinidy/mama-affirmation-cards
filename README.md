@@ -8,8 +8,7 @@ There is no login, server or tracking. Notes and kept cards are saved only in th
 
 ## Before a wide launch
 
-- **All 450 cards are first drafts written by AI (Claude).** The original card bank was not available when the site was built. Every card is marked `Draft` in the spreadsheet and needs a person's review.
-- **Euphoric cards need a clinician's review.** Feeling very high while barely sleeping can be a warning sign after birth. They are marked in the `Notes` column.
+- **All the cards are first drafts written by AI (Claude).** The original card bank was not available when the site was built. Every card is marked `Draft` in the spreadsheet and needs a person's review.
 - Have a clinician also read the cards where `Support referral` is `Yes`.
 - Confirm the phone numbers in `src/components/SupportPanel.tsx` on the official sites.
 - Set `INCLUDED_STATUSES` in `scripts/build-cards.ts` to `['Reviewed', 'Live']`, so that only reviewed cards are published.
